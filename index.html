@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Юлия Давлетбаева — бизнес-консалтинг | Блог</title>
+  <meta name="description" content="Практичные статьи: продажи, процессы, запасы и маркетинг в дистрибьюции. Консалтинг Юлии Давлетбаевой." />
+  <meta property="og:title" content="Юлия Давлетбаева — бизнес-консалтинг" />
+  <meta property="og:description" content="Продажи, процессы, запасы и маркетинг: практичные статьи и консультации." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{
+      --bg:#0b0c0f;
+      --card:#12141a;
+      --card2:#0f1116;
+      --text:#e9ebf1;
+      --muted:#b6bac7;
+      --line:#232635;
+      --accent:#7dd3fc;
+      --accent2:#a78bfa;
+      --radius:18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --max: 1100px;
+      --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: radial-gradient(1200px 700px at 20% 0%, rgba(167,139,250,.18), transparent 60%),
+                  radial-gradient(900px 600px at 70% 10%, rgba(125,211,252,.14), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      font-family:var(--font);
+      line-height:1.55;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    .topbar{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(11,12,15,.65);
+      border-bottom:1px solid rgba(35,38,53,.7);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px;
+    }
+    .brand{display:flex; align-items:center; gap:12px; font-weight:700}
+    .badge{
+      font-size:12px; color:var(--muted);
+      border:1px solid rgba(35,38,53,.9);
+      padding:4px 10px; border-radius:999px;
+      background: rgba(18,20,26,.7);
+    }
+    .navlinks{display:flex; gap:14px; flex-wrap:wrap; align-items:center; justify-content:flex-end}
+    .link{color:var(--muted); font-weight:600; font-size:14px}
+    .link:hover{color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 14px; border-radius:999px;
+      border:1px solid rgba(35,38,53,.9);
+      background: rgba(18,20,26,.8);
+      color:var(--text);
+      font-weight:700;
+      transition: transform .08s ease, background .2s ease, border-color .2s ease;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{background: rgba(18,20,26,1); border-color: rgba(125,211,252,.5)}
+    .btn:active{transform: translateY(1px)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(125,211,252,.22), rgba(167,139,250,.18));
+      border-color: rgba(125,211,252,.45);
+    }
+    .btn.primary:hover{border-color: rgba(167,139,250,.55)}
+    .hero{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:22px;
+      padding: 26px 0 8px;
+    }
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr; }
+    }
+    .card{
+      border:1px solid rgba(35,38,53,.9);
+      background: linear-gradient(180deg, rgba(18,20,26,.92), rgba(15,17,22,.92));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .card .pad{padding:20px}
+    .h1{font-size:38px; line-height:1.15; margin:0 0 12px}
+    .sub{color:var(--muted); margin:0 0 18px; font-size:16px}
+    .kpi{display:flex; gap:10px; flex-wrap:wrap; margin:10px 0 0}
+    .chip{
+      font-size:12px; font-weight:800;
+      border-radius:999px; padding:6px 10px;
+      background: rgba(35,38,53,.55);
+      border:1px solid rgba(35,38,53,.9);
+      color: var(--muted);
+    }
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width: 700px){ .grid2{grid-template-columns:1fr} }
+    .service{
+      padding:14px;
+      border-radius: 16px;
+      border:1px solid rgba(35,38,53,.85);
+      background: rgba(18,20,26,.55);
+    }
+    .service h3{margin:0 0 6px; font-size:16px}
+    .service p{margin:0; color:var(--muted); font-size:14px}
+    .heroimg{
+      width:100%; height:100%;
+      min-height: 330px;
+      object-fit: cover;
+      filter: saturate(1.05) contrast(1.05);
+    }
+    .section{padding:18px 0}
+    .section h2{margin:0 0 12px; font-size:22px}
+    .muted{color:var(--muted)}
+    .blogbar{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+      padding: 14px 0 10px;
+    }
+    .search{
+      flex: 1 1 260px;
+      display:flex; gap:10px; align-items:center;
+      border:1px solid rgba(35,38,53,.9);
+      background: rgba(18,20,26,.6);
+      border-radius:999px;
+      padding: 10px 14px;
+    }
+    .search input{
+      width:100%; background:transparent; border:0; outline:0; color:var(--text);
+      font-size:14px;
+    }
+    .filters{display:flex; gap:8px; flex-wrap:wrap}
+    .pill{
+      padding:8px 12px; border-radius:999px;
+      border:1px solid rgba(35,38,53,.9);
+      background: rgba(18,20,26,.6);
+      color:var(--muted);
+      font-weight:800; font-size:12px;
+      cursor:pointer;
+    }
+    .pill.active{color:var(--text); border-color: rgba(125,211,252,.55)}
+    .posts{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    @media (max-width: 980px){ .posts{grid-template-columns: repeat(2, 1fr);} }
+    @media (max-width: 640px){ .posts{grid-template-columns: 1fr;} }
+    .post{
+      padding:16px;
+      border-radius: 18px;
+      border:1px solid rgba(35,38,53,.85);
+      background: rgba(18,20,26,.55);
+      display:flex; flex-direction:column; gap:10px;
+      min-height: 210px;
+    }
+    .post .meta{display:flex; align-items:center; justify-content:space-between; gap:10px}
+    .cat{
+      font-size:12px; font-weight:900;
+      color: rgba(125,211,252,.95);
+    }
+    .read{
+      margin-top:auto;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      color:var(--muted); font-weight:800; font-size:13px;
+    }
+    .post h3{margin:0; font-size:16px; line-height:1.25}
+    .post p{margin:0; color:var(--muted); font-size:14px}
+    .articleHead{
+      display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    }
+    .back{color:var(--muted); font-weight:800}
+    .back:hover{color:var(--text)}
+    .article h1{margin:6px 0 10px; font-size:32px; line-height:1.15}
+    .article h2{margin:18px 0 10px; font-size:20px}
+    .article p, .article li{color:var(--muted); font-size:15px}
+    .article ul{margin:8px 0 8px 18px}
+    .toc{
+      padding:14px;
+      border:1px solid rgba(35,38,53,.85);
+      background: rgba(18,20,26,.55);
+      border-radius: 16px;
+    }
+    .toc a{display:block; padding:6px 0; color:var(--muted); font-weight:700}
+    .toc a:hover{color:var(--text)}
+    .cta{
+      margin-top:18px;
+      border:1px solid rgba(125,211,252,.35);
+      background: linear-gradient(135deg, rgba(125,211,252,.14), rgba(167,139,250,.10));
+      border-radius: 18px;
+      padding:16px;
+    }
+    .cta h3{margin:0 0 6px}
+    .cta p{margin:0 0 12px; color:var(--muted)}
+    .form{
+      display:grid; grid-template-columns: 1fr 1fr; gap:10px;
+    }
+    @media (max-width: 700px){ .form{grid-template-columns: 1fr;} }
+    .field{
+      border:1px solid rgba(35,38,53,.9);
+      background: rgba(18,20,26,.65);
+      border-radius: 14px;
+      padding: 10px 12px;
+      color: var(--text);
+      outline: none;
+      width:100%;
+      font-size:14px;
+    }
+    textarea.field{min-height:92px; resize:vertical; grid-column:1/-1}
+    .small{font-size:12px; color:var(--muted)}
+    .footer{
+      margin-top:24px; padding:18px 0 40px;
+      border-top:1px solid rgba(35,38,53,.7);
+      color:var(--muted);
+      display:flex; gap:14px; flex-wrap:wrap; align-items:flex-start; justify-content:space-between;
+    }
+    .contactlist a{color:var(--text); font-weight:800}
+    .contactlist a:hover{color:var(--accent)}
+    .split{display:flex; gap:10px; flex-wrap:wrap}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap nav">
+      <div class="brand">
+        <div style="width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,rgba(125,211,252,.35),rgba(167,139,250,.28));border:1px solid rgba(125,211,252,.35)"></div>
+        <div>
+          <div style="font-size:14px;line-height:1.1">Юлия Давлетбаева</div>
+          <div class="badge">бизнес-консалтинг</div>
+        </div>
+      </div>
+      <div class="navlinks">
+        <a class="link" href="#home">Главная</a>
+        <a class="link" href="#blog">Блог</a>
+        <a class="link" href="#contacts">Контакты</a>
+        <a class="btn primary" href="#contacts">Получить разбор</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="card">
+        <div class="pad">
+          <h1 class="h1">Системно выстраиваю продажи и коммерческие процессы</h1>
+          <p class="sub">
+            Отдел продаж, обучение, CRM, стыки с маркетингом/логистикой, управление запасами и маркетинг-бюджет в дистрибьюции.
+            Без «воды» — через метрики, регламенты и управляемость.
+          </p>
+          <div class="split">
+            <a class="btn primary" href="#contacts">Запросить аудит</a>
+            <a class="btn" href="#blog">Читать блог</a>
+          </div>
+
+          <div class="kpi">
+            <span class="chip">B2B / дистрибьюция</span>
+            <span class="chip">KPI + мотивация</span>
+            <span class="chip">CRM-дисциплина</span>
+            <span class="chip">стыки отделов (SLA)</span>
+            <span class="chip">запасы: дефицит/излишки</span>
+          </div>
+        </div>
+
+        <div class="pad" style="border-top:1px solid rgba(35,38,53,.7)">
+          <div class="grid2">
+            <div class="service">
+              <h3>Построение/перезапуск ОП</h3>
+              <p>структура, роли, процессы, KPI, внедрение и контроль</p>
+            </div>
+            <div class="service">
+              <h3>Диагностика продаж</h3>
+              <p>воронка, конверсии, причины просадки, план на 30 дней</p>
+            </div>
+            <div class="service">
+              <h3>Обучение менеджеров</h3>
+              <p>микро-тренинги, тесты, контроль навыков «в поле»</p>
+            </div>
+            <div class="service">
+              <h3>Запасы и планирование</h3>
+              <p>ABC/XYZ, точки заказа, страховой запас, отчёты контроля</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="heroimg" src="img/yulia-hero.png" alt="Юлия Давлетбаева" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <div class="pad" style="display:grid;grid-template-columns: 1fr 1fr;gap:14px;align-items:center">
+          <div>
+            <h2>Как проходит работа</h2>
+            <ol class="muted" style="margin:0; padding-left:18px">
+              <li>Вводная встреча 30–45 минут: цель, контекст, ограничения</li>
+              <li>Диагностика: данные, интервью, CRM/отчёты, наблюдение процессов</li>
+              <li>План 30/60/90: шаги, роли, метрики, контрольные точки</li>
+              <li>Внедрение: регламенты, обучение, ритм управления</li>
+              <li>Сопровождение: закрепление результата и корректировки</li>
+            </ol>
+          </div>
+          <div class="card" style="border:0; box-shadow:none; background:transparent">
+            <img class="heroimg" src="img/yulia-portrait.png" alt="Юлия Давлетбаева — портрет" style="min-height:260px;border-radius:18px;border:1px solid rgba(35,38,53,.85)"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG LIST -->
+    <section id="blog" class="section">
+      <div class="articleHead">
+        <div>
+          <h2 style="margin:0">Блог</h2>
+          <div class="muted">Продажи · Запасы · Маркетинг — прикладно, коротко, по делу</div>
+        </div>
+        <a class="back" href="#home">↑ на главную</a>
+      </div>
+
+      <div class="blogbar">
+        <div class="search" title="Поиск по статьям">
+          <span class="muted" style="font-weight:900">🔎</span>
+          <input id="q" placeholder="Поиск: KPI, CRM, запасы, бюджет…" />
+        </div>
+        <div class="filters">
+          <button class="pill active" data-filter="all">Все</button>
+          <button class="pill" data-filter="sales">Продажи</button>
+          <button class="pill" data-filter="ops">Запасы</button>
+          <button class="pill" data-filter="mkt">Маркетинг</button>
+        </div>
+      </div>
+
+      <div id="posts" class="posts"></div>
+    </section>
+
+    <!-- ARTICLE VIEW -->
+    <section id="article" class="section hidden">
+      <div class="card">
+        <div class="pad article">
+          <div class="articleHead">
+            <a class="back" href="#blog">← к списку статей</a>
+            <div class="badge" id="articleCat">категория</div>
+          </div>
+          <h1 id="articleTitle"></h1>
+          <p class="muted" id="articleLead"></p>
+
+          <div class="toc" id="toc"></div>
+          <div id="articleBody"></div>
+
+          <div class="cta" id="contacts">
+            <h3>Нужен разбор вашей ситуации?</h3>
+            <p>Опишите задачу — отвечу с планом первых шагов и уточняющими вопросами.</p>
+
+            <form id="leadForm">
+              <div class="form">
+                <input class="field" name="name" placeholder="Имя" required />
+                <input class="field" name="contact" placeholder="Телефон или Telegram" required />
+                <textarea class="field" name="message" placeholder="Коротко: что хотите улучшить?" required></textarea>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:10px">
+                <button class="btn primary" type="submit">Отправить запрос</button>
+                <div class="small">
+                  <span style="font-weight:900;color:var(--text)">Контакты:</span>
+                  <a href="tel:+79241031844">+7 (924) 103-18-44</a> ·
+                  <a href="https://t.me/Dav249" target="_blank" rel="noopener">Telegram @Dav249</a> ·
+                  <a href="mailto:Ula249@yandex.ru">Ula249@yandex.ru</a> ·
+                  <a href="https://wa.me/79241031844" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+              </div>
+              <div class="small" style="margin-top:10px">
+                Отправляя форму, вы соглашаетесь на обработку данных для обратной связи.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>
+        <div style="font-weight:900;color:var(--text)">Юлия Давлетбаева</div>
+        <div class="muted">бизнес-консалтинг · продажи · процессы · запасы · маркетинг</div>
+      </div>
+      <div class="contactlist">
+        <div class="muted">Связаться:</div>
+        <div><a href="tel:+79241031844">+7 (924) 103-18-44</a></div>
+        <div><a href="https://t.me/Dav249" target="_blank" rel="noopener">Telegram @Dav249</a></div>
+        <div><a href="mailto:Ula249@yandex.ru">Ula249@yandex.ru</a></div>
+      </div>
+      <div class="muted">© <span id="year"></span></div>
+    </div>
+  </main>
+
+  <script>
+    const POSTS = [
+      {
+        id:"sale1",
+        cat:"sales",
+        catLabel:"Продажи",
+        title:"Как создать отдел продаж: цель → процессы → команда → контроль",
+        lead:"Запуск отдела продаж — это система, а не найм «пары менеджеров». Пошаговая последовательность для управляемого результата.",
+        sections:[
+          ["Определите цель отдела продаж",[
+            "Цель должна быть измеримой и привязанной к бизнес-логике: рост выручки/валовой прибыли, выход в новый сегмент, повышение сервиса или конкурентоспособности.",
+            "Сразу зафиксируйте критерии результата: воронка, конверсия, маржа, сроки, SLA по реакции."
+          ]],
+          ["Опишите процесс от лида до оплаты",[
+            "Минимум: этапы воронки, критерии перехода, ответственные и сроки. Если этапы не зафиксированы — вы не управляете конверсией.",
+            "Параллельно задайте обязательные поля: источник, сегмент, причина отказа — чтобы диагностика была возможна."
+          ]],
+          ["Роли и структура",[
+            "Подберите модель под цикл сделки: кто ведёт новых, кто — текущих, кто отвечает за контроль качества.",
+            "Рассчитайте нагрузку: сколько активных сделок может вести один менеджер без потери качества."
+          ]],
+          ["Инструменты",[
+            "CRM — не архив, а инструмент управления. Нужны: задачи, стадии, причины отказов, отчёты по активности и конверсии.",
+            "Добавьте шаблоны: КП, письма, чек-листы звонков — чтобы качество было воспроизводимым."
+          ]],
+          ["KPI и мотивация",[
+            "Берите 3–5 KPI: валовая прибыль/выручка, ключевая конверсия, активность как прокси, качество данных CRM.",
+            "Мотивация должна усиливать правильное поведение. Избегайте схем, которые стимулируют «рисовать активность»."
+          ]],
+          ["Ритм управления",[
+            "Планёрки, разборы сделок, контроль звонков/переписок, еженедельная аналитика воронки.",
+            "Без ритма контроля система деградирует — даже если старт был сильным."
+          ]]
+        ]
+      },
+      {
+        id:"sdprodlems",
+        cat:"sales",
+        catLabel:"Продажи",
+        title:"Почему отдел продаж проседает: 6 причин и диагностика",
+        lead:"Просадка редко бывает «просто сезонностью». Обычно ломается один из элементов системы: люди, процесс, предложение или управление.",
+        sections:[
+          ["Причина 1: падает качество лидов",[
+            "Сравните конверсии по источникам, причины отказов и долю целевых сегментов. Часто проблема — в критериях лида или ожиданиях клиента.",
+            "Решение: поправить оффер, скрипт первичного контакта и правила квалификации."
+          ]],
+          ["Причина 2: воронка не управляется",[
+            "Если этапы размыты, а причины отказов не фиксируются — вы не понимаете, где теряете деньги.",
+            "Решение: чёткие критерии перехода + обязательные поля + дисциплина ведения сделок."
+          ]],
+          ["Причина 3: не хватает навыков у менеджеров",[
+            "Симптом: много разговоров, мало следующего шага и закрытий.",
+            "Решение: микро-тренинги, разбор конкретных звонков/переписок, контроль качества."
+          ]],
+          ["Причина 4: CRM «для галочки»",[
+            "Симптом: отчёты не сходятся с реальностью, руководитель управляет «по ощущениям».",
+            "Решение: минимальный набор обязательных правил и регулярная проверка качества данных."
+          ]],
+          ["Причина 5: мотивация ломает поведение",[
+            "Платим только за выручку — получаем «плохие» сделки, скидки, рост дебиторки.",
+            "Решение: связать бонусы с тем, что важно бизнесу (маржа, дисциплина, качество)."
+          ]],
+          ["Причина 6: нет управления и ритма контроля",[
+            "Без регулярных разборов и аналитики отдел деградирует.",
+            "Решение: ритм встреч, метрики недели, разбор причин отклонений и план действий."
+          ]]
+        ]
+      },
+      {
+        id:"education",
+        cat:"sales",
+        catLabel:"Продажи",
+        title:"Обучение менеджеров: как встроить в работу и измерять эффект",
+        lead:"Обучение работает, когда оно встроено в рутину и измеряется. Иначе это разовая активность без закрепления.",
+        sections:[
+          ["Что тренируем в первую очередь",[
+            "Продукт и аргументацию, диагностику потребности, обработку возражений, ведение сделки до следующего шага.",
+            "Лучше меньше тем, но больше практики и контроля."
+          ]],
+          ["Как встроить в неделю",[
+            "10–15 минут микро-тренинга на планёрке; 1 раз в неделю разбор звонка/переписки; 1 раз в 2 недели — разбор сделок.",
+            "Важно фиксировать правила: что считается «хорошо», и как проверяется."
+          ]],
+          ["Как измерять эффект",[
+            "Теория: короткие тесты (лучше на следующий день). Практика: чек-лист качества + выборочный контроль.",
+            "Смотрите не только знания, но и изменение конверсии на ключевых этапах."
+          ]],
+          ["Роль руководителя",[
+            "Если руководитель не участвует, обучение не закрепится. Нужны регулярность и обратная связь по конкретным кейсам.",
+            "Идеально: база знаний + стандарты + контроль качества."
+          ]]
+        ]
+      },
+      {
+        id:"cooperation",
+        cat:"sales",
+        catLabel:"Продажи",
+        title:"Стыки с другими отделами: как перестать терять клиентов внутри компании",
+        lead:"Клиент часто уходит не из-за цены, а из-за хаоса на стыках: продажи, склад, логистика, маркетинг, финансы.",
+        sections:[
+          ["Где обычно «рвётся»",[
+            "Подтверждение наличия/сроков, передача заказа, документы/оплаты, возвраты и рекламации.",
+            "Проблема почти всегда в отсутствии правил и прозрачной ответственности."
+          ]],
+          ["Что фиксируем в регламенте",[
+            "Кто инициирует задачу и где она создаётся, какие данные обязательны, сроки реакции (SLA), кто подтверждает и что считается выполнением.",
+            "Сделайте единый «источник правды» — CRM или таблица, но одна."
+          ]],
+          ["Как внедрять без сопротивления",[
+            "Начните с 2–3 самых болезненных процессов. Настройте отчёт по SLA и разбор нарушений.",
+            "Постепенно расширяйте на остальные стыки — после первых результатов."
+          ]]
+        ]
+      },
+      {
+        id:"inventory",
+        cat:"ops",
+        catLabel:"Запасы",
+        title:"Управление запасами: дефицит, излишки и правила пополнения",
+        lead:"Запасы напрямую влияют на прибыль: дефицит убивает выручку, излишки замораживают деньги и ведут к списаниям.",
+        sections:[
+          ["Сегментация ABC/XYZ",[
+            "ABC — вклад товара в оборот/маржу, XYZ — стабильность спроса. Это помогает понять, где нужен высокий сервис-уровень.",
+            "Без сегментации вы пытаетесь управлять всем одинаково — и платите за это."
+          ]],
+          ["Правила пополнения",[
+            "Для каждой группы задайте точку заказа, страховой запас, период пересмотра и порядок исключений.",
+            "Важно учитывать срок поставки и фактическую оборачиваемость."
+          ]],
+          ["Контрольные отчёты",[
+            "Минимум: дефицит (упущенная продажа), излишки/медленнооборачиваемое, прогноз vs факт, причины отклонений.",
+            "Эти отчёты — база для корректировки правил и взаимодействия отделов."
+          ]]
+        ]
+      },
+      {
+        id:"market",
+        cat:"mkt",
+        catLabel:"Маркетинг",
+        title:"Маркетинговый бюджет в дистрибьюции: деньги производителей и свои цели",
+        lead:"Чтобы бюджет был управляемым, разделите источники финансирования и привяжите расходы к KPI и отчётности по брендам.",
+        sections:[
+          ["Разведите источники финансирования",[
+            "Отдельно учитывайте поддержку производителей, ресурсы производителя, собственные расходы на развитие и на стимулирование продаж.",
+            "Так бюджет можно защищать и исполнять без путаницы."
+          ]],
+          ["Доходная и расходная часть",[
+            "Доходная часть — ожидаемая поддержка, расходная — мероприятия и затраты. Привязка к брендам обязательна.",
+            "Для каждого производителя заранее определите формат отчёта и подтверждение результата."
+          ]],
+          ["Типовые статьи расходов и KPI",[
+            "Реклама, PR, мероприятия, исследования, трейд-маркетинг. KPI: лиды/продажи/доля полки/охваты — по вашей модели.",
+            "Главное — заранее договориться, что именно считается успехом."
+          ]]
+        ]
+      }
+    ];
+
+    const postsEl = document.getElementById("posts");
+    const qEl = document.getElementById("q");
+    const pills = [...document.querySelectorAll(".pill")];
+    const articleSection = document.getElementById("article");
+    const blogSection = document.getElementById("blog");
+    const articleTitle = document.getElementById("articleTitle");
+    const articleLead = document.getElementById("articleLead");
+    const articleBody = document.getElementById("articleBody");
+    const toc = document.getElementById("toc");
+    const articleCat = document.getElementById("articleCat");
+
+    let activeFilter = "all";
+
+    function escapeHtml(s){
+      return s.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));
+    }
+
+    function renderPosts(){
+      const q = (qEl.value || "").trim().toLowerCase();
+      const items = POSTS.filter(p => {
+        const matchesFilter = activeFilter === "all" || p.cat === activeFilter;
+        const blob = (p.title + " " + p.lead + " " + p.sections.map(x => x[0] + " " + x[1].join(" ")).join(" ")).toLowerCase();
+        const matchesQ = !q || blob.includes(q);
+        return matchesFilter && matchesQ;
+      });
+
+      postsEl.innerHTML = items.map(p => `
+        <a class="post" href="#post-${p.id}">
+          <div class="meta">
+            <div class="cat">${p.catLabel}</div>
+            <div class="badge">читать</div>
+          </div>
+          <h3>${escapeHtml(p.title)}</h3>
+          <p>${escapeHtml(p.lead)}</p>
+          <div class="read"><span>Открыть статью</span><span>→</span></div>
+        </a>
+      `).join("");
+
+      if(!items.length){
+        postsEl.innerHTML = `
+          <div class="post" style="grid-column:1/-1">
+            <h3>Ничего не найдено</h3>
+            <p>Попробуйте другой запрос или сбросьте фильтр.</p>
+          </div>
+        `;
+      }
+    }
+
+    function renderArticle(postId){
+      const p = POSTS.find(x => x.id === postId);
+      if(!p){ location.hash = "#blog"; return; }
+
+      blogSection.classList.add("hidden");
+      articleSection.classList.remove("hidden");
+
+      articleTitle.textContent = p.title;
+      articleLead.textContent = p.lead;
+      articleCat.textContent = p.catLabel;
+
+      toc.innerHTML = `<div style="font-weight:900;color:var(--text);margin-bottom:6px">Оглавление</div>` +
+        p.sections.map((s, i) => `<a href="#post-${p.id}-s${i}">${escapeHtml(s[0])}</a>`).join("");
+
+      articleBody.innerHTML = p.sections.map((s, i) => {
+        const secId = `post-${p.id}-s${i}`;
+        const paras = s[1].map(t => `<p>${escapeHtml(t)}</p>`).join("");
+        return `<h2 id="${secId}">${escapeHtml(s[0])}</h2>${paras}`;
+      }).join("");
+
+      window.scrollTo({top:0, behavior:"instant"});
+      document.title = `${p.title} — Юлия Давлетбаева`;
+    }
+
+    function showBlog(){
+      articleSection.classList.add("hidden");
+      blogSection.classList.remove("hidden");
+      document.title = "Юлия Давлетбаева — бизнес-консалтинг | Блог";
+    }
+
+    pills.forEach(b => b.addEventListener("click", () => {
+      pills.forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      activeFilter = b.dataset.filter;
+      renderPosts();
+    }));
+
+    qEl.addEventListener("input", renderPosts);
+
+    function route(){
+      const h = location.hash || "#home";
+      if(h.startsWith("#post-")){
+        const id = h.replace("#post-","").split("-s")[0];
+        renderArticle(id);
+      } else {
+        showBlog();
+      }
+      if(h.includes("-s")){
+        const el = document.getElementById(h.substring(1));
+        if(el) el.scrollIntoView({behavior:"smooth"});
+      }
+    }
+    window.addEventListener("hashchange", route);
+
+    // На GitHub Pages автосенд в Telegram-бота делать нельзя безопасно (нужен сервер).
+    // Поэтому здесь — резерв: открываем Telegram для ручного контакта.
+    document.getElementById("leadForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const name = fd.get("name");
+      const contact = fd.get("contact");
+      const msg = fd.get("message");
+      const text = `Заявка с сайта%0AИмя: ${encodeURIComponent(name)}%0AКонтакт: ${encodeURIComponent(contact)}%0AСообщение: ${encodeURIComponent(msg)}`;
+      window.open(`https://t.me/Dav249`, "_blank");
+      alert("Открылся Telegram. Скопируйте сообщение из формы и отправьте Юлии @Dav249.");
+      e.target.reset();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderPosts();
+    route();
+  </script>
+</body>
+</html>
